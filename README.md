@@ -29,7 +29,6 @@ I'm someone who loves adventures, exploring new places, and discovering things I
 
 - Learn more programming languages.
 - Improve my coding skills.
-- Explore more things about IT.
 - Pass my subjects and successfully finish BSIT.
   
 
